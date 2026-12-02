@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>今日の運勢 | 占いの小部屋</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='uranai.css') }}">
+</head>
+<body>
+  <main class="fortune-card">
+    <p class="eyebrow">YOUR DAILY FORTUNE</p>
+    <h1>今日の運勢を占おう</h1>
+    <p class="intro">名前と生年月日を入力して、今日の運勢をチェックしましょう。</p>
+    <form action="/uranai/play" method="POST">
+      <label for="name">お名前</label>
+      <input type="text" id="name" name="name" placeholder="例：愛工太郎" required>
+      <label for="birthday">生年月日</label>
+      <input type="date" id="birthday" name="birthday" required>
+      <button type="submit">占う <span aria-hidden="true">→</span></button>
+    </form>
+    <a class="back-link" href="/">トップページへ戻る</a>
+  </main>
+</body>
+</html>
