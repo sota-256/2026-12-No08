@@ -80,6 +80,14 @@ def janken_play():
                            hand=hand,
                            cpu=cpu)
 
+# 4. 占いアプリの入力画面
+@app.route('/uranai')
+def uranai():
+    return render_template('uranai_form.html')
+
+@app.route('/uranai/play', methods=["POST"])
+def uranai_play():
+    pass
 
 if __name__ == '__main__':
     # portは適宜書き換えてください
